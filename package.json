@@ -1,0 +1,33 @@
+{
+  "name": "bunyod-non-backend",
+  "version": "1.0.0",
+  "description": "Backend for Bunyod Non - Internet Do'kon",
+  "main": "api/index.ts",
+  "scripts": {
+    "dev": "nodemon src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed": "ts-node src/seed.ts",
+    "seed-admin": "ts-node src/seed-admin.ts",
+    "vercel-build": "npm run build"
+  },
+  "keywords": ["express", "mongodb", "baky"],
+  "author": "Bunyod Non Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "node-telegram-bot-api": "^0.61.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.15",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.5",
+    "@types/node-telegram-bot-api": "^0.61.7",
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
